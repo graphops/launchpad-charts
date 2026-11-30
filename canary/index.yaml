@@ -5853,6 +5853,15 @@ entries:
       version: 0.1.0
   graph-network-indexer:
     - apiVersion: v2
+      created: "2026-11-30T12:50:14Z"
+      description: Deploy and scale the [Graph Network Indexer](https://github.com/graphprotocol/indexer) components inside Kubernetes with ease
+      digest: 5f60363c6bda1170e2c0b6da710c65695389af47602bfe8578cb62c3a5327894
+      name: graph-network-indexer
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/graph-network-indexer-0.7.7-canary.46/graph-network-indexer-0.7.7-canary.46.tgz
+      version: 0.7.7-canary.46
+    - apiVersion: v2
       created: "2026-11-27T00:17:12Z"
       description: Deploy and scale the [Graph Network Indexer](https://github.com/graphprotocol/indexer) components inside Kubernetes with ease
       digest: 24366e7e809d08f510b7bad31100be0865a1bbbb07878c1f81eb731c385dee29
@@ -14754,6 +14763,16 @@ entries:
       version: 0.7.0
   proxyd:
     - apiVersion: v2
+      appVersion: v4.39.0
+      created: "2026-11-30T12:50:14Z"
+      description: Deploy and scale [proxyd](https://github.com/ethereum-optimism/infra/tree/main/proxyd) inside Kubernetes with ease
+      digest: 39d54d9e92c26738cbb9ea9be9b0837deae863192f98c44ec3138a36a2dfeb68
+      name: proxyd
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/proxyd-0.7.14-canary.14/proxyd-0.7.14-canary.14.tgz
+      version: 0.7.14-canary.14
+    - apiVersion: v2
       appVersion: v4.38.0
       created: "2026-11-27T00:17:12Z"
       description: Deploy and scale [proxyd](https://github.com/ethereum-optimism/infra/tree/main/proxyd) inside Kubernetes with ease
@@ -16645,7 +16664,7 @@ entries:
   reth:
     - apiVersion: v2
       appVersion: v2.1.0
-      created: "2026-11-27T00:31:57.94267851Z"
+      created: "2026-11-30T13:05:17.57969977Z"
       description: Deploy and scale [Reth](https://github.com/paradigmxyz/reth) inside Kubernetes with ease
       digest: 250c08184b5f4c52db7125d55e9a39d697850abf83a9d13988dfddfff1d88a7f
       name: reth
@@ -16837,7 +16856,7 @@ entries:
       version: 0.2.18
     - apiVersion: v2
       appVersion: 1.0.7
-      created: "2026-11-27T00:31:57.98614391Z"
+      created: "2026-11-30T13:05:17.604617824Z"
       description: Deploy a Graphcast Subgraph Radio into your Kubernetes stack
       digest: 8e5a2f4bf7cbfc1af03891f1211e10ec0abd62e486b76b368882fd34c4d58610
       name: subgraph-radio
@@ -16847,7 +16866,7 @@ entries:
       version: v0.2.18-canary.3
     - apiVersion: v2
       appVersion: 1.0.7
-      created: "2026-11-27T00:31:57.985141044Z"
+      created: "2026-11-30T13:05:17.604247523Z"
       description: Deploy a Graphcast Subgraph Radio into your Kubernetes stack
       digest: 78a6d4736c7e0576143afa159191a8d451c4bce118a4a566122f672e97973906
       name: subgraph-radio
@@ -17388,4 +17407,4 @@ entries:
   subgraph-radio-v0.2.18-canary.2: []
   subgraph-radio-v0.2.18-canary.3: []
   reth-v0.1.0-canary.1: []
-generated: "2026-11-27T00:31:56.15930047Z"
+generated: "2026-11-30T13:05:16.497148328Z"
