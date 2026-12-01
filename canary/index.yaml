@@ -5853,6 +5853,15 @@ entries:
       version: 0.1.0
   graph-network-indexer:
     - apiVersion: v2
+      created: "2026-12-01T03:30:01Z"
+      description: Deploy and scale the [Graph Network Indexer](https://github.com/graphprotocol/indexer) components inside Kubernetes with ease
+      digest: 38103133faa4fc23f0daec1c47ae6812abb67bd80dee244493f16c108c1f0221
+      name: graph-network-indexer
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/graph-network-indexer-0.7.7-canary.47/graph-network-indexer-0.7.7-canary.47.tgz
+      version: 0.7.7-canary.47
+    - apiVersion: v2
       created: "2026-11-30T12:50:14Z"
       description: Deploy and scale the [Graph Network Indexer](https://github.com/graphprotocol/indexer) components inside Kubernetes with ease
       digest: 5f60363c6bda1170e2c0b6da710c65695389af47602bfe8578cb62c3a5327894
@@ -12901,6 +12910,16 @@ entries:
       version: 0.1.0
   nimbus:
     - apiVersion: v2
+      appVersion: multiarch-v26.11.2
+      created: "2026-12-01T03:30:01Z"
+      description: Deploy and scale [Nimbus](https://github.com/status-im/nimbus-eth2) inside Kubernetes with ease
+      digest: c2d49d5d8ee10181da16d208912de76f809749386efba87d79b94142fbeedf7b
+      name: nimbus
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/nimbus-0.6.18-canary.6/nimbus-0.6.18-canary.6.tgz
+      version: 0.6.18-canary.6
+    - apiVersion: v2
       appVersion: multiarch-v26.10.2
       created: "2026-10-23T15:26:36Z"
       description: Deploy and scale [Nimbus](https://github.com/status-im/nimbus-eth2) inside Kubernetes with ease
@@ -16664,7 +16683,7 @@ entries:
   reth:
     - apiVersion: v2
       appVersion: v2.1.0
-      created: "2026-11-30T13:05:17.57969977Z"
+      created: "2026-12-01T03:43:17.486953873Z"
       description: Deploy and scale [Reth](https://github.com/paradigmxyz/reth) inside Kubernetes with ease
       digest: 250c08184b5f4c52db7125d55e9a39d697850abf83a9d13988dfddfff1d88a7f
       name: reth
@@ -16856,7 +16875,7 @@ entries:
       version: 0.2.18
     - apiVersion: v2
       appVersion: 1.0.7
-      created: "2026-11-30T13:05:17.604617824Z"
+      created: "2026-12-01T03:43:17.519034779Z"
       description: Deploy a Graphcast Subgraph Radio into your Kubernetes stack
       digest: 8e5a2f4bf7cbfc1af03891f1211e10ec0abd62e486b76b368882fd34c4d58610
       name: subgraph-radio
@@ -16866,7 +16885,7 @@ entries:
       version: v0.2.18-canary.3
     - apiVersion: v2
       appVersion: 1.0.7
-      created: "2026-11-30T13:05:17.604247523Z"
+      created: "2026-12-01T03:43:17.518572414Z"
       description: Deploy a Graphcast Subgraph Radio into your Kubernetes stack
       digest: 78a6d4736c7e0576143afa159191a8d451c4bce118a4a566122f672e97973906
       name: subgraph-radio
@@ -17407,4 +17426,4 @@ entries:
   subgraph-radio-v0.2.18-canary.2: []
   subgraph-radio-v0.2.18-canary.3: []
   reth-v0.1.0-canary.1: []
-generated: "2026-11-30T13:05:16.497148328Z"
+generated: "2026-12-01T03:43:16.145548194Z"
