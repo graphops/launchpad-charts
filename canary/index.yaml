@@ -5883,6 +5883,15 @@ entries:
       version: 0.1.0
   graph-network-indexer:
     - apiVersion: v2
+      created: "2026-12-16T22:54:38Z"
+      description: Deploy and scale the [Graph Network Indexer](https://github.com/graphprotocol/indexer) components inside Kubernetes with ease
+      digest: 89affe307fbdfc3cebef3a00bdff66fffef5a0dae7553e26b70fe72daccf5d43
+      name: graph-network-indexer
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/graph-network-indexer-0.7.7-canary.57/graph-network-indexer-0.7.7-canary.57.tgz
+      version: 0.7.7-canary.57
+    - apiVersion: v2
       created: "2026-12-16T04:53:21Z"
       description: Deploy and scale the [Graph Network Indexer](https://github.com/graphprotocol/indexer) components inside Kubernetes with ease
       digest: aa2273f54131dcce4be40d7479d18ee4eb481b60947d2340a6380a04d7d894f3
@@ -8225,6 +8234,16 @@ entries:
   graph-node:
     - apiVersion: v2
       appVersion: v0.45.0
+      created: "2026-12-16T22:54:38Z"
+      description: Deploy and scale [Graph Node](https://github.com/graphprotocol/graph-node) inside Kubernetes with ease
+      digest: b04f21a3abeb80d3ee3c3e12f465b1e65fd597baadb700eefe956dbdae54f149
+      name: graph-node
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/graph-node-0.6.15-canary.1/graph-node-0.6.15-canary.1.tgz
+      version: 0.6.15-canary.1
+    - apiVersion: v2
+      appVersion: v0.45.0
       created: "2026-09-05T05:40:02Z"
       description: Deploy and scale [Graph Node](https://github.com/graphprotocol/graph-node) inside Kubernetes with ease
       digest: b3d6c615d54086cc2002162fd7913f23d64ba0fe05fc2950443d4c0b5af4f009
@@ -9995,6 +10014,16 @@ entries:
       urls:
         - https://github.com/graphops/launchpad-charts/releases/download/heimdall-1.0.0/heimdall-1.0.0.tgz
       version: 1.0.0
+    - apiVersion: v2
+      appVersion: 1.6.0
+      created: "2026-12-16T22:54:38Z"
+      description: Deploy and scale [Heimdall](https://github.com/maticnetwork/heimdall) inside Kubernetes with ease
+      digest: d47e75b55b0ce23798db1c8177250a0307bcdf28d977b783914e709406030e1d
+      name: heimdall
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/heimdall-0.0.22-canary.10/heimdall-0.0.22-canary.10.tgz
+      version: 0.0.22-canary.10
     - apiVersion: v2
       appVersion: 1.6.0
       created: "2026-12-16T04:53:21Z"
@@ -14773,6 +14802,16 @@ entries:
   openebs-rawfile-localpv:
     - apiVersion: v2
       appVersion: 0.8.0
+      created: "2026-12-16T22:54:38Z"
+      description: RawFile Driver Container Storage Interface
+      digest: 4c29ae93f701a6b68cb714b851c8cc006d03897da8384f11714dabbf7aa3f1c2
+      name: openebs-rawfile-localpv
+      type: application
+      urls:
+        - https://github.com/graphops/launchpad-charts/releases/download/openebs-rawfile-localpv-0.9.1-canary.23/openebs-rawfile-localpv-0.9.1-canary.23.tgz
+      version: 0.9.1-canary.23
+    - apiVersion: v2
+      appVersion: 0.8.0
       created: "2026-12-16T04:53:21Z"
       description: RawFile Driver Container Storage Interface
       digest: b632d6db6958aa9370ab5c94fcd92366bd10fb02a470d04a5659773940ea29fb
@@ -17034,7 +17073,7 @@ entries:
   reth:
     - apiVersion: v2
       appVersion: v2.1.0
-      created: "2026-12-16T05:05:58.323783419Z"
+      created: "2026-12-16T23:08:14.07623545Z"
       description: Deploy and scale [Reth](https://github.com/paradigmxyz/reth) inside Kubernetes with ease
       digest: 250c08184b5f4c52db7125d55e9a39d697850abf83a9d13988dfddfff1d88a7f
       name: reth
@@ -17226,7 +17265,7 @@ entries:
       version: 0.2.18
     - apiVersion: v2
       appVersion: 1.0.7
-      created: "2026-12-16T05:05:58.355178251Z"
+      created: "2026-12-16T23:08:14.111613866Z"
       description: Deploy a Graphcast Subgraph Radio into your Kubernetes stack
       digest: 8e5a2f4bf7cbfc1af03891f1211e10ec0abd62e486b76b368882fd34c4d58610
       name: subgraph-radio
@@ -17236,7 +17275,7 @@ entries:
       version: v0.2.18-canary.3
     - apiVersion: v2
       appVersion: 1.0.7
-      created: "2026-12-16T05:05:58.354700822Z"
+      created: "2026-12-16T23:08:14.110274734Z"
       description: Deploy a Graphcast Subgraph Radio into your Kubernetes stack
       digest: 78a6d4736c7e0576143afa159191a8d451c4bce118a4a566122f672e97973906
       name: subgraph-radio
@@ -17777,4 +17816,4 @@ entries:
   subgraph-radio-v0.2.18-canary.2: []
   subgraph-radio-v0.2.18-canary.3: []
   reth-v0.1.0-canary.1: []
-generated: "2026-12-16T05:05:56.961446136Z"
+generated: "2026-12-16T23:08:12.516016099Z"
