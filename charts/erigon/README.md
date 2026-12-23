@@ -2,7 +2,7 @@
 
 Deploy and scale [Erigon](https://github.com/erigontech/erigon) inside Kubernetes with ease
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) ![Version: 0.13.1](https://img.shields.io/badge/Version-0.13.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v3.6.1](https://img.shields.io/badge/AppVersion-v3.6.1-informational?style=flat-square)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) ![Version: 0.13.1](https://img.shields.io/badge/Version-0.13.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v3.9.0](https://img.shields.io/badge/AppVersion-v3.9.0-informational?style=flat-square)
 
 ## Features
 
@@ -217,13 +217,13 @@ We do not recommend that you upgrade the application by overriding `image.tag`. 
  | statefulNode.p2pNodePort.port | NodePort to use for the single multiplexed P2P listener. Must be unique. | int | `31000` |
  | statefulNode.podAnnotations | Annotations for the `Pod` | object | `{}` |
  | statefulNode.podSecurityContext | Pod-wide security context | object | `{"fsGroup":1000,"runAsGroup":1000,"runAsNonRoot":true,"runAsUser":1000}` |
- | statefulNode.privateApi.ratelimit |  | int | `31872` |
+ | statefulNode.privateApi.ratelimit | Max simultaneous private API requests (erigon: --private.api.ratelimit) | int | `31872` |
  | statefulNode.pruneMode | Sets the pruning mode to use (archive, validator, full) | string | `"archive"` |
  | statefulNode.readinessProbe | Sets a readinessProbe configuration for the container | object | `{}` |
  | statefulNode.resources |  | object | `{}` |
  | statefulNode.rollingUpdatePartition | When using a RollingUpdate update strategy in the StatefulSet, sets a partition index to only update PODs with that index or higher | int | `0` |
- | statefulNode.rpc.batch.concurrency |  | int | `2` |
- | statefulNode.rpc.batch.limit |  | int | `100` |
+ | statefulNode.rpc.batch.concurrency | Goroutines to process a single batch request (erigon: --rpc.batch.concurrency) | int | `2` |
+ | statefulNode.rpc.batch.limit | Maximum number of requests in a batch (erigon: --rpc.batch.limit) | int | `100` |
  | statefulNode.service.ports.grpc-erigon | Service Port to expose Erigon GRPC interface on | int | `9090` |
  | statefulNode.service.ports.http-beaconapi | Service Port to expose Beacon API interface on | int | `5555` |
  | statefulNode.service.ports.http-engineapi | Service Port to expose engineAPI interface on | int | `8551` |
