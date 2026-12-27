@@ -62,7 +62,7 @@ You can disable default groups and define your own.
       PGDATABASE: graph
       PGHOST: my-pg-host
 
-    secretEnv:   
+    secretEnv:    
       PGUSER:
         secretName: postgres-config
         key: username
@@ -91,7 +91,7 @@ You can disable default groups and define your own.
       PGDATABASE: graph
       PGHOST: my-pg-host
 
-    secretEnv:   
+    secretEnv:    
       PGUSER:
         secretName: postgres-config
         key: username
